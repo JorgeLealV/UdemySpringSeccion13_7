@@ -21,6 +21,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 // import com.andres.curso.springboot.app.springbootcrud.ProductValidation;
+// cambio de lugar de package
 import com.andres.curso.springboot.app.springbootcrud.entities.Product;
 import com.andres.curso.springboot.app.springbootcrud.services.ProductService;
 
